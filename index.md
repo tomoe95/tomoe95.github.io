@@ -10,8 +10,10 @@ DRAFT — not published. / 下書き（未公開）
 
 **Mikiwame helps you spot fake emails: it marks likely scams in red and suspicious mail in yellow.**
 
-TODO(owner): screenshot — Gmail side panel showing "🔴 Likely fake" with reasons
-TODO(owner): screenshot — Mac Mail inbox with a red and a yellow message
+![Gmail: the Mikiwame panel shows "🔴 Likely fake", score 130 and four reasons](images/gmail-danger-en.png)
+![Mac Mail: likely fakes in red, suspicious mail in yellow; the banner above the email and the "Why" panel show the reasons](images/mac-danger-en.png)
+
+![Mac Mail: a genuine Google email with the green "Verified official" banner and panel](images/mac-official-en.png)
 
 ### How it decides
 Mikiwame gives each email points for warning signs and shows the result with the reasons:
@@ -66,8 +68,10 @@ Contact: [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) · 
 
 **Mikiwame は偽物のメールを見分ける手助けをします。詐欺の可能性が高いメールを赤、怪しいメールを黄色で示します。**
 
-TODO(owner): スクリーンショット — Gmail のパネルに「🔴 偽物の可能性が高い」と理由が表示されている画面
-TODO(owner): スクリーンショット — Mac のメールで赤と黄色のメールが並んでいる画面
+![Gmail：Mikiwame のパネルに「🔴 偽物の可能性が高い」、スコア 130 と4つの理由](images/gmail-danger-ja.png)
+![Mac のメール：偽物の可能性は赤、要注意は黄色。メールの上のバナーと「判定の理由」のパネルに理由が表示される](images/mac-danger-ja.png)
+
+![Mac のメール：本物の Google のメールに緑の「公式確認済み」のバナーとパネル](images/mac-official-ja.png)
 
 ### どうやって判断するか
 Mikiwame は怪しい点ごとに点数を付け、結果と理由を表示します。
