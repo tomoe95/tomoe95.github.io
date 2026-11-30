@@ -31,8 +31,8 @@ Please include:
 - send phishing or spam to other people, or run denial-of-service tests.
 
 ### What happens next
-- You will get a first reply within **TODO(owner): e.g. 7 days**.
-- I will confirm the problem, fix it and tell you when the fix is released. Please give me **TODO(owner): e.g. 90 days**
+- You will get a first reply within **7 days**.
+- I will confirm the problem, fix it and tell you when the fix is released. Please give me **90 days**
   before publishing details, or until the fix is out if that is sooner.
 - If you want, I will credit you in the release notes.
 
@@ -64,8 +64,8 @@ Mikiwame が見逃した詐欺メールや、本物なのに偽物と判定さ�
 - 他人にフィッシングやスパムを送ること、サービス妨害（DoS）のテストをすること
 
 ### その後の流れ
-- **TODO(owner): 例 7日** 以内に最初の返信をします。
-- 問題を確認して修正し、修正版の公開時にお知らせします。詳細を公開するのは **TODO(owner): 例 90日** 後、または修正版の公開後の早い方まで待ってください。
+- **7日** 以内に最初の返信をします。
+- 問題を確認して修正し、修正版の公開時にお知らせします。詳細を公開するのは **90日** 後、または修正版の公開後の早い方まで待ってください。
 - 希望があれば、リリースノートにお名前を載せます。
 
 Mikiwame は個人が空き時間に開発しているため、報奨金制度はありません。
