@@ -45,14 +45,18 @@ Privacy Policy (https://policies.google.com/privacy).
 ### Mac app (Mail extension)
 
 **What it reads, and when.** When the Mail app on your Mac downloads a new message into an Inbox, Mail gives that message
-to the Mikiwame extension. Mikiwame reads the sender, recipients, subject, text and technical headers. It skips only
-copies of emails you sent to yourself.
+to the Mikiwame extension. Mikiwame reads the sender, recipients, subject, text and technical headers. It also checks an email
+**when you open it** (in any mailbox), to show the warning banner described below. It skips only copies of emails you
+sent to yourself, and it never looks into encrypted or digitally signed emails.
 
 **What happens to it.**
 - The check runs **entirely on your Mac**. The extension is not allowed to use the internet (macOS sandbox), so it cannot
   send anything anywhere.
 - Nothing is stored: no copies, no history. A short technical line (the result, e.g. "caution, score 35") is written to
   your Mac's own system log; it contains no subject, sender or text and stays on your Mac.
+- **Banner:** when you open an email that looks fake, suspicious or verified official, Mail shows a short Mikiwame
+  banner above it; "Why" shows the reasons. The email itself is never changed, and Mikiwame never signs or encrypts
+  emails you send.
 - **Marks:** likely fakes get a red background and red flag, suspicious mail a yellow background and yellow flag.
   The background colour stays on your Mac. **The flag is saved by Mail on your mail server** (iCloud, Gmail or Outlook)
   so that it also appears on your iPhone — the same as when you flag an email yourself.
@@ -129,13 +133,16 @@ Mikiwame は、メールが本物か詐欺っぽいかを確かめるツール�
 
 **何を、いつ読むか。** Mac のメール App が新しいメールを受信トレイにダウンロードしたとき、メール App がそのメールを
 Mikiwame 拡張機能に渡します。Mikiwame は差出人・宛先・件名・本文・技術的なヘッダーを読みます。
-自分から自分に送ったメールの控えだけは判定しません。
+また、メールを**開いたとき**にも（どのメールボックスでも）、下で説明するバナーを出すために判定します。
+自分から自分に送ったメールの控えだけは判定せず、暗号化・電子署名されたメールの中は見ません。
 
 **読んだ内容の扱い。**
 - 判定は**すべてあなたの Mac の中**で行われます。拡張機能はインターネットを使うことを許可されていない（macOS のサンドボックス）ため、
   どこにも何も送れません。
 - 何も保存しません（コピー・履歴なし）。結果の短い技術的な記録（例：「要注意、スコア 35」）が Mac のシステムログに書かれますが、
   件名・差出人・本文は含まれず、Mac の外には出ません。
+- **バナー：** 偽物の可能性・要注意・公式確認済みのメールを開くと、メール App がその上に Mikiwame の短いバナーを表示します。
+  「判定の理由」で理由を確認できます。メールそのものは変更せず、送信するメールに署名や暗号化をすることもありません。
 - **マーク：** 偽物の可能性が高いメールは赤い背景と赤い旗、要注意のメールは黄色の背景と黄色の旗が付きます。
   背景色はその Mac だけに残ります。**旗はメール App がメールサーバー（iCloud・Gmail・Outlook）に保存する**ため、
   iPhone にも表示されます（自分で旗を付けたときと同じです）。

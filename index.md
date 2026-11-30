@@ -39,7 +39,7 @@ website or app instead of the link in the email.
 | | Gmail add-on | Mac Mail extension |
 |---|---|---|
 | Where | Gmail on the web, and the Gmail app on iPhone / Android | The Mail app on a Mac (iCloud, Gmail and Outlook accounts) |
-| What you see | A panel with the result and the reasons when you open an email | Red / yellow background and a flag on new emails |
+| What you see | A panel with the result and the reasons when you open an email | Red / yellow background and a flag on new emails; a banner with the reasons when you open one |
 | On your phone | Yes, in the Gmail app | The flag appears in Mail on iPhone (the background colour does not) |
 
 ### Limits
@@ -94,7 +94,7 @@ Mikiwame は怪しい点ごとに点数を付け、結果と理由を表示し�
 | | Gmail アドオン | Mac のメール拡張機能 |
 |---|---|---|
 | どこで | Web 版 Gmail と、iPhone / Android の Gmail アプリ | Mac のメール App（iCloud・Gmail・Outlook のアカウント） |
-| 表示 | メールを開くと、結果と理由のパネル | 新着メールに赤／黄色の背景と旗 |
+| 表示 | メールを開くと、結果と理由のパネル | 新着メールに赤／黄色の背景と旗。開くと理由付きのバナー |
 | スマホでは | Gmail アプリで表示 | iPhone のメールに旗が表示（背景色は表示されない） |
 
 ### 制限
