@@ -8,14 +8,14 @@ DRAFT — not published. / 下書き（未公開）
 
 ## English
 
-This page is about security problems **in Mikiwame itself** — for example a way to make Mikiwame show "✅ Verified
+This page is about security problems **in Tashika Mail itself** — for example a way to make Tashika Mail show "✅ Verified
 official" or "⚪ Normal" for a scam, to make it crash on purpose, or to make it read or reveal more than it should.
 
-To report a scam email that Mikiwame missed, or a genuine email it marked as fake, email [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) with the subject
-"Mikiwame feedback" — that is not a security report.
+To report a scam email that Tashika Mail missed, or a genuine email it marked as fake, email [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) with the subject
+"Tashika Mail feedback" — that is not a security report.
 
 ### How to report
-Send an email to **[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)** with the subject "Mikiwame security".
+Send an email to **[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)** with the subject "Tashika Mail security".
 Please do not open a public issue or post about it before it is fixed.
 
 Please include:
@@ -36,21 +36,21 @@ Please include:
   before publishing details, or until the fix is out if that is sooner.
 - If you want, I will credit you in the release notes.
 
-Mikiwame is developed by one person in their free time, so there is no bug bounty.
+Tashika Mail is developed by one person in their free time, so there is no bug bounty.
 **Good-faith research that follows these rules is welcome, and I will not take legal action against it.**
 
 ---
 
 ## 日本語
 
-このページは **Mikiwame 自体のセキュリティ上の問題**についてです。たとえば、詐欺メールを Mikiwame に「✅ 公式確認済み」や
+このページは **Tashika Mail 自体のセキュリティ上の問題**についてです。たとえば、詐欺メールを Tashika Mail に「✅ 公式確認済み」や
 「⚪ 通常」と表示させる方法、わざと判定を止めさせる方法、本来より多くの情報を読ませたり漏らさせたりする方法などです。
 
-Mikiwame が見逃した詐欺メールや、本物なのに偽物と判定されたメールの報告は、[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) に件名「Mikiwame feedback」で送ってください
+Tashika Mail が見逃した詐欺メールや、本物なのに偽物と判定されたメールの報告は、[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) に件名「Tashika Mail feedback」で送ってください
 （セキュリティ報告ではありません）。
 
 ### 報告のしかた
-**[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)** に、件名「Mikiwame security」でメールを送ってください。
+**[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)** に、件名「Tashika Mail security」でメールを送ってください。
 修正されるまで、公開の issue や SNS などに書かないでください。
 
 含めてほしいこと：
@@ -68,5 +68,5 @@ Mikiwame が見逃した詐欺メールや、本物なのに偽物と判定さ�
 - 問題を確認して修正し、修正版の公開時にお知らせします。詳細を公開するのは **90日** 後、または修正版の公開後の早い方まで待ってください。
 - 希望があれば、リリースノートにお名前を載せます。
 
-Mikiwame は個人が空き時間に開発しているため、報奨金制度はありません。
+Tashika Mail は個人が空き時間に開発しているため、報奨金制度はありません。
 **このルールに沿った善意の調査は歓迎します。法的措置をとることはありません。**

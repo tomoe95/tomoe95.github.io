@@ -1,4 +1,4 @@
-# Mikiwame（ミキワメ）
+# Tashika Mail（タシカメール）
 
 DRAFT — not published. / 下書き（未公開）
 
@@ -8,17 +8,17 @@ DRAFT — not published. / 下書き（未公開）
 
 ## English
 
-**Mikiwame helps you spot fake emails: it marks likely scams in red and suspicious mail in yellow.**
+**Tashika Mail helps you spot fake emails: it marks likely scams in red and suspicious mail in yellow.**
 
-![Gmail: the Mikiwame panel shows "🔴 Likely fake", score 130 and four reasons](images/gmail-danger-en.png)
+![Gmail: the Tashika Mail panel shows "🔴 Likely fake", score 130 and four reasons](images/gmail-danger-en.png)
 ![Mac Mail: likely fakes in red, suspicious mail in yellow; the banner above the email and the "Why" panel show the reasons](images/mac-danger-en.png)
 
 ![Mac Mail: a genuine Google email with the green "Verified official" banner and panel](images/mac-official-en.png)
 
 ### How it decides
-Mikiwame gives each email points for warning signs and shows the result with the reasons:
+Tashika Mail gives each email points for warning signs and shows the result with the reasons:
 - **Did the sender pass the email provider's checks?** Gmail, iCloud and Outlook record whether a message really came from
-  the domain it claims (SPF, DKIM, DMARC). Mikiwame reads your own provider's result — and ignores fake results that
+  the domain it claims (SPF, DKIM, DMARC). Tashika Mail reads your own provider's result — and ignores fake results that
   scammers hide further down in the message.
 - **Is the sender pretending to be a company?** Look-alike addresses such as `amaz0n-co-jp.com`, or a display name that says
   "Apple" while the address is something else.
@@ -33,7 +33,7 @@ Mikiwame gives each email points for warning signs and shows the result with the
 | 🟡 Caution | Some warning signs — check through the official website or app before clicking |
 | 🔴 Likely fake | Strong signs of a scam — don't click, don't reply |
 
-**Mikiwame helps; it cannot guarantee.** A ⚪ or ✅ result means no warning signs were found — not that an email is safe.
+**Tashika Mail helps; it cannot guarantee.** A ⚪ or ✅ result means no warning signs were found — not that an email is safe.
 A real account can be hacked, and new tricks appear all the time. If something feels wrong, check through the official
 website or app instead of the link in the email.
 
@@ -53,10 +53,10 @@ website or app instead of the link in the email.
 
 ### Install
 - Gmail add-on: TODO(owner): Google Workspace Marketplace link
-- Mac app: TODO(owner): download link / Mac App Store link — then Mail → Settings… → Extensions → tick Mikiwame
+- Mac app: TODO(owner): download link / Mac App Store link — then Mail → Settings… → Extensions → tick Tashika Mail
 
 ### Privacy
-Everything happens inside your Google account or on your Mac. Mikiwame has no server, stores nothing and sends your emails
+Everything happens inside your Google account or on your Mac. Tashika Mail has no server, stores nothing and sends your emails
 nowhere. Read the [privacy policy](privacy.md).
 
 ### Contact
@@ -66,17 +66,17 @@ Contact: [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) · 
 
 ## 日本語
 
-**Mikiwame は偽物のメールを見分ける手助けをします。詐欺の可能性が高いメールを赤、怪しいメールを黄色で示します。**
+**Tashika Mail は偽物のメールを見分ける手助けをします。詐欺の可能性が高いメールを赤、怪しいメールを黄色で示します。**
 
-![Gmail：Mikiwame のパネルに「🔴 偽物の可能性が高い」、スコア 130 と4つの理由](images/gmail-danger-ja.png)
+![Gmail：Tashika Mail のパネルに「🔴 偽物の可能性が高い」、スコア 130 と4つの理由](images/gmail-danger-ja.png)
 ![Mac のメール：偽物の可能性は赤、要注意は黄色。メールの上のバナーと「判定の理由」のパネルに理由が表示される](images/mac-danger-ja.png)
 
 ![Mac のメール：本物の Google のメールに緑の「公式確認済み」のバナーとパネル](images/mac-official-ja.png)
 
 ### どうやって判断するか
-Mikiwame は怪しい点ごとに点数を付け、結果と理由を表示します。
+Tashika Mail は怪しい点ごとに点数を付け、結果と理由を表示します。
 - **送信元はメールサービスの認証を通ったか？** Gmail・iCloud・Outlook は、メールが名乗っているドメインから本当に送られたか
-  （SPF・DKIM・DMARC）を記録しています。Mikiwame はあなたのメールサービス自身の結果を読み、詐欺師がメールの下の方に
+  （SPF・DKIM・DMARC）を記録しています。Tashika Mail はあなたのメールサービス自身の結果を読み、詐欺師がメールの下の方に
   仕込む偽の結果は無視します。
 - **会社になりすましていないか？** `amaz0n-co-jp.com` のような似せたアドレスや、表示名は「Apple」なのにアドレスは別物、など。
 - **リンクは表示どおりの場所に行くか？** `https://www.apple.com` と表示されているのに別の場所へ行くリンク、IP アドレスへのリンク、
@@ -90,7 +90,7 @@ Mikiwame は怪しい点ごとに点数を付け、結果と理由を表示し�
 | 🟡 要注意 | 怪しい点がある。リンクを開く前に公式サイトやアプリで確認を |
 | 🔴 偽物の可能性が高い | 詐欺の可能性が高い。リンクを開かず、返信もしないで |
 
-**Mikiwame は手助けであり、保証ではありません。** ⚪ や ✅ は「怪しい点が見つからなかった」という意味で、安全を保証するものではありません。
+**Tashika Mail は手助けであり、保証ではありません。** ⚪ や ✅ は「怪しい点が見つからなかった」という意味で、安全を保証するものではありません。
 本物のアカウントが乗っ取られることもあり、新しい手口も次々に生まれます。少しでもおかしいと感じたら、メールのリンクではなく
 公式サイトやアプリから確認してください。
 
@@ -109,10 +109,10 @@ Mikiwame は怪しい点ごとに点数を付け、結果と理由を表示し�
 
 ### インストール
 - Gmail アドオン：TODO(owner): Google Workspace Marketplace のリンク
-- Mac アプリ：TODO(owner): ダウンロード／Mac App Store のリンク — その後 メール → 設定… → 機能拡張 → Mikiwame にチェック
+- Mac アプリ：TODO(owner): ダウンロード／Mac App Store のリンク — その後 メール → 設定… → 機能拡張 → Tashika Mail にチェック
 
 ### プライバシー
-すべてあなたの Google アカウントの中か、あなたの Mac の中で行われます。Mikiwame にはサーバーがなく、何も保存せず、
+すべてあなたの Google アカウントの中か、あなたの Mac の中で行われます。Tashika Mail にはサーバーがなく、何も保存せず、
 メールをどこにも送りません。詳しくは[プライバシーポリシー](privacy.md)をご覧ください。
 
 ### 連絡先
