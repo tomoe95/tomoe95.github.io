@@ -1,13 +1,10 @@
 # Mikiwame（ミキワメ）— website / ウェブサイト
 
-Website, privacy policy and security policy for **Mikiwame**, a tool that helps you spot fake emails
-(Gmail add-on and Mac Mail extension).
+Website for **Mikiwame**, a tool that helps you spot fake emails (Gmail add-on and Mac Mail extension).
+Mikiwame（ミキワメ）のウェブサイトです。偽物のメールを見分ける手助けをするツール（Gmail アドオンと Mac のメール拡張機能）です。
 
-Mikiwame（ミキワメ）のウェブサイト、プライバシーポリシー、セキュリティポリシーです。
-偽物のメールを見分ける手助けをするツール（Gmail アドオンと Mac のメール拡張機能）です。
+**Status: coming soon.** The live site (branch `main`) only shows a short "coming soon" page.
+The drafts of the website, privacy policy and security policy are on the [`draft`](../../tree/draft) branch and are not released yet.
 
-**Status: draft — not released yet. / 状態：下書き（未公開・リリース前）**
-
-- [index.md](index.md) — what Mikiwame does / Mikiwame とは
-- [privacy.md](privacy.md) — privacy policy / プライバシーポリシー
-- [SECURITY.md](SECURITY.md) — reporting security problems / セキュリティ上の問題の報告
+**状態：準備中。** 公開中のサイト（`main` ブランチ）は「準備中」のページだけです。
+ウェブサイト・プライバシーポリシー・セキュリティポリシーの下書きは [`draft`](../../tree/draft) ブランチにあり、まだ公開していません。
