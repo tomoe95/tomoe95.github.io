@@ -9,9 +9,9 @@ DRAFT — not published. / 下書き（未公開）
 ## English
 
 **Product:** Mikiwame（ミキワメ）
-**Developer and data controller:** TODO(owner): your name, city, country (EU)
+**Developer and data controller:** Tomoe Tezuka, based in Hungary (EU)
 **Contact:** [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)
-**Last updated:** TODO(owner): date of publication
+**Last updated:** 30 November 2026
 
 ### In short
 Mikiwame checks whether an email looks genuine or like a scam. **It does all of this inside your Google account
@@ -41,11 +41,6 @@ delete anything.
 **Google's processing.** The add-on is built with Google Apps Script. Its code runs on Google's servers, as you, inside
 your own Google account — your email is checked where it already is. Google's processing is covered by Google's own
 Privacy Policy (https://policies.google.com/privacy).
-
-TODO(owner): ONLY if you keep error logging ("STACKDRIVER") on, replace "Nothing is sent" above with:
-> If the add-on crashes in an unexpected way, Google sends a technical error report (error message and time) to the
-> developer's Google Cloud project. These reports are designed not to contain your emails. They are kept for
-> TODO(owner): N days and used only to fix bugs.
 
 ### Mac app (Mail extension)
 
@@ -79,28 +74,28 @@ technical access logs such as IP addresses; see the [GitHub General Privacy Stat
 The developer is the data controller for Mikiwame. Because Mikiwame does not collect or store personal data, we
 normally hold no data about you that we could show, correct or delete. You can still contact us with any question or
 request ([mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)), and you have the right to complain to a data-protection authority — in
-TODO(owner): your country, the TODO(owner): name of your national data-protection authority.
+Hungary this is the National Authority for Data Protection and Freedom of Information (NAIH, [naih.hu](https://naih.hu)), or the authority
+of the EU country where you live.
 
 ### Children
 Mikiwame is a general tool and does not knowingly collect data from anyone, including children.
 
 ### Changes
 If this policy changes, the new version will be published on this page with a new date. Important changes will be
-announced on TODO(owner): website / release notes.
+announced on this website.
 
 ### Limited Use (Google)
-Mikiwame's use of information received from Google APIs adheres to the Google API Services User Data Policy, including
-the Limited Use requirements. TODO(owner): Google requires this sentence for Gmail scopes — keep it and link
-https://developers.google.com/terms/api-services-user-data-policy
+Mikiwame's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including
+the Limited Use requirements.
 
 ---
 
 ## 日本語
 
 **製品名：** Mikiwame（ミキワメ）
-**開発者・データ管理者：** TODO(owner): 氏名、都市、国（EU）
+**開発者・データ管理者：** Tomoe Tezuka（ハンガリー在住・EU）
 **連絡先：** [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)
-**最終更新日：** TODO(owner): 公開日
+**最終更新日：** 2026年11月30日
 
 ### 要約
 Mikiwame は、メールが本物か詐欺っぽいかを確かめるツールです。**判定はすべてあなたの Google アカウント（Gmail）の中か、
@@ -129,11 +124,6 @@ Mikiwame は、メールが本物か詐欺っぽいかを確かめるツール�
 **Google による処理。** このアドオンは Google Apps Script で作られています。コードは Google のサーバー上で、
 あなたとして、あなた自身の Google アカウントの中で動きます。つまりメールは、もともとある場所（Google）で判定されます。
 この処理には Google のプライバシーポリシー（https://policies.google.com/privacy）が適用されます。
-
-TODO(owner): エラーログ（「STACKDRIVER」）をオンのままにする場合だけ、上の「何も送りません」を次の文に置き換える：
-> アドオンが予期しない形で停止した場合、Google が技術的なエラー報告（エラーメッセージと時刻）を開発者の Google Cloud
-> プロジェクトに送ります。この報告にはメールの内容が含まれないように作られています。保存期間は TODO(owner): N 日で、
-> 不具合の修正にのみ使います。
 
 ### Mac アプリ（メール拡張機能）
 
@@ -165,14 +155,13 @@ Mikiwame 拡張機能に渡します。Mikiwame は差出人・宛先・件名�
 ### あなたの権利（EU・GDPR）
 Mikiwame のデータ管理者は開発者です。Mikiwame は個人データを収集・保存しないため、通常、開示・訂正・削除できるあなたのデータを
 私たちは持っていません。それでも質問や請求はいつでも連絡先（[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)）へどうぞ。
-また、データ保護監督機関（TODO(owner): 国名 の TODO(owner): 監督機関名）に苦情を申し立てる権利があります。
+また、データ保護監督機関（ハンガリーでは国家データ保護・情報自由機関 NAIH、[naih.hu](https://naih.hu)、またはお住まいの EU 加盟国の監督機関）に苦情を申し立てる権利があります。
 
 ### 子ども
 Mikiwame は一般向けのツールで、子どもを含め誰からも意図的にデータを集めることはありません。
 
 ### 変更
-このポリシーを変更した場合は、新しい日付とともにこのページで公開します。重要な変更は TODO(owner): ウェブサイト／リリースノート でお知らせします。
+このポリシーを変更した場合は、新しい日付とともにこのページで公開します。重要な変更はこのウェブサイトでお知らせします。
 
 ### 限定使用（Google）
-Mikiwame による Google API から受け取った情報の使用は、限定使用の要件を含む Google API サービスのユーザーデータに関するポリシーに準拠します。
-TODO(owner): Gmail の権限を使う場合 Google がこの一文を求めています。https://developers.google.com/terms/api-services-user-data-policy へのリンクを残すこと。
+Mikiwame による Google API から受け取った情報の使用は、限定使用の要件を含む [Google API サービスのユーザーデータに関するポリシー](https://developers.google.com/terms/api-services-user-data-policy)に準拠します。
