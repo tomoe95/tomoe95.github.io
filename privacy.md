@@ -10,7 +10,7 @@ DRAFT — not published. / 下書き（未公開）
 
 **Product:** Mikiwame（ミキワメ）
 **Developer and data controller:** TODO(owner): your name, city, country (EU)
-**Contact:** TODO(owner): contact email
+**Contact:** [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)
 **Last updated:** TODO(owner): date of publication
 
 ### In short
@@ -65,8 +65,8 @@ copies of emails you sent to yourself.
 
 ### What we do not do
 We do not sell, rent or share data. We do not use your emails to train AI or for anything other than showing you the result.
-This website uses no cookies, analytics or third-party scripts. The website host (TODO(owner): e.g. GitHub Pages) may keep
-technical access logs such as IP addresses; see its own privacy policy (TODO(owner): link).
+This website uses no cookies, analytics or third-party scripts. The website host (GitHub Pages) may keep
+technical access logs such as IP addresses; see the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ### How to stop using Mikiwame and remove its access
 - **Gmail:** open https://workspace.google.com/marketplace → ⚙️ "Manage apps" → Mikiwame → "Uninstall".
@@ -78,7 +78,7 @@ technical access logs such as IP addresses; see its own privacy policy (TODO(own
 ### Your rights (EU / GDPR)
 The developer is the data controller for Mikiwame. Because Mikiwame does not collect or store personal data, we
 normally hold no data about you that we could show, correct or delete. You can still contact us with any question or
-request (TODO(owner): contact email), and you have the right to complain to a data-protection authority — in
+request ([mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)), and you have the right to complain to a data-protection authority — in
 TODO(owner): your country, the TODO(owner): name of your national data-protection authority.
 
 ### Children
@@ -99,7 +99,7 @@ https://developers.google.com/terms/api-services-user-data-policy
 
 **製品名：** Mikiwame（ミキワメ）
 **開発者・データ管理者：** TODO(owner): 氏名、都市、国（EU）
-**連絡先：** TODO(owner): 連絡用メールアドレス
+**連絡先：** [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)
 **最終更新日：** TODO(owner): 公開日
 
 ### 要約
@@ -153,7 +153,7 @@ Mikiwame 拡張機能に渡します。Mikiwame は差出人・宛先・件名�
 
 ### 行わないこと
 データの販売・貸与・共有はしません。メールを AI の学習など、結果を表示する以外の目的に使いません。このウェブサイトは Cookie・アクセス解析・外部スクリプトを使いません。
-サイトのホスティング事業者（TODO(owner): 例 GitHub Pages）は IP アドレスなどの技術的なアクセスログを保存することがあります（TODO(owner): その事業者のプライバシーポリシーへのリンク）。
+サイトのホスティング事業者（GitHub Pages）は IP アドレスなどの技術的なアクセスログを保存することがあります（[GitHub のプライバシーに関する声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)）。
 
 ### 利用をやめる・アクセスを取り消す方法
 - **Gmail：** https://workspace.google.com/marketplace → ⚙️「アプリを管理」→ Mikiwame →「アンインストール」。
@@ -164,7 +164,7 @@ Mikiwame 拡張機能に渡します。Mikiwame は差出人・宛先・件名�
 
 ### あなたの権利（EU・GDPR）
 Mikiwame のデータ管理者は開発者です。Mikiwame は個人データを収集・保存しないため、通常、開示・訂正・削除できるあなたのデータを
-私たちは持っていません。それでも質問や請求はいつでも連絡先（TODO(owner): 連絡用メールアドレス）へどうぞ。
+私たちは持っていません。それでも質問や請求はいつでも連絡先（[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)）へどうぞ。
 また、データ保護監督機関（TODO(owner): 国名 の TODO(owner): 監督機関名）に苦情を申し立てる権利があります。
 
 ### 子ども

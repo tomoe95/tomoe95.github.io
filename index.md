@@ -58,7 +58,7 @@ Everything happens inside your Google account or on your Mac. Mikiwame has no se
 nowhere. Read the [privacy policy](privacy.md).
 
 ### Contact
-TODO(owner): contact email · Security problems: see [SECURITY.md](SECURITY.md)
+Contact: [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) · Security problems: see [SECURITY.md](SECURITY.md)
 
 ---
 
@@ -112,4 +112,4 @@ Mikiwame は怪しい点ごとに点数を付け、結果と理由を表示し�
 メールをどこにも送りません。詳しくは[プライバシーポリシー](privacy.md)をご覧ください。
 
 ### 連絡先
-TODO(owner): 連絡用メールアドレス ・ セキュリティ上の問題は [SECURITY.md](SECURITY.md) をご覧ください
+連絡先：[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) ・ セキュリティ上の問題は [SECURITY.md](SECURITY.md) をご覧ください
