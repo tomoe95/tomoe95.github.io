@@ -1,9 +1,11 @@
-# Website / ウェブサイト
+# Checker-chan（チェッカーちゃん）— website / ウェブサイト
 
-Website for a tool that helps you spot fake emails (Gmail add-on and Mac Mail extension).
-偽物のメールを見分ける手助けをするツール（Gmail アドオンと Mac のメール拡張機能）のウェブサイトです。
+Source of **https://tomoe95.github.io/** — the website, privacy policy and security policy for Checker-chan,
+a tool that helps you spot fake emails (Gmail add-on and Mac Mail extension). Code: https://github.com/tomoe95/phishing-mail-checker
 
-**Status: coming soon.** The live site (branch `main`) only shows a short "coming soon" page.
-Drafts are on the [`draft`](../../tree/draft) branch and are not released yet.
+**https://tomoe95.github.io/** のソースです。偽物のメールを見分ける手助けをする Checker-chan（Gmail アドオンと Mac のメール拡張機能）の
+ウェブサイト・プライバシーポリシー・セキュリティポリシーです。
 
-**状態：準備中。** 公開中のサイト（`main` ブランチ）は「準備中」のページだけです。下書きは [`draft`](../../tree/draft) ブランチにあります。
+- `index.md` — start page, forwards to `en/` or `ja/` by the browser's first language (nothing is stored)
+- `en/`, `ja/` — home, privacy policy, security policy
+- `_layouts/default.html`, `assets/css/style.css` — design · `images/` — screenshots (personal data removed)

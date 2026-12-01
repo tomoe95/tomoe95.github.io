@@ -1,3 +1,11 @@
-# サイト名を固定（GitHub のプロフィール名がタイトルに付かないように）/ fixed site title (no profile name in the title)
-title: Coming soon
-description: A tool that helps you spot fake emails — coming soon / 偽物のメールを見分ける手助けをするツール — 準備中
+# サイト設定 / site settings
+title: Checker-chan
+description: Helps you spot fake emails in Gmail and Mail on the Mac — 偽物のメールを見分ける手助けをします
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: true      # Markdown inside <div>/<section> blocks (hero, gallery)
+exclude: [README.md]
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }

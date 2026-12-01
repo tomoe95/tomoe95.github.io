@@ -1,7 +1,17 @@
-# Coming soon / 準備中
+---
+title: Checker-chan
+---
 
-**A tool that helps you spot fake emails** is on its way: likely scams are marked red, suspicious mail yellow —
-in Gmail and in Mail on the Mac.
+<div class="chooser">
+<h1>Checker-chan</h1>
+<p>Choose your language · 言語を選んでください</p>
+<div class="choices"><a href="en/" hreflang="en">English</a><a href="ja/" hreflang="ja">日本語</a></div>
+</div>
 
-**偽物のメールを見分ける手助けをするツール**を準備中です。詐欺の可能性が高いメールを赤、怪しいメールを黄色で示します
-（Gmail と Mac のメール App に対応）。
+<script>
+// 閲覧者のブラウザの第一言語で振り分け（何も保存しない）/ forward by the browser's first language (nothing is stored)
+(function () {
+  var lang = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+  location.replace(/^ja\b/i.test(lang) ? 'ja/' : 'en/');
+})();
+</script>
