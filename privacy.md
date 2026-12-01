@@ -2,9 +2,11 @@
 
 DRAFT — not published. / 下書き（未公開）
 
-[English](#english) · [日本語](#日本語)
+[English](#en) · [日本語](#ja)
 
 ---
+
+<a id="en"></a>
 
 ## English
 
@@ -93,6 +95,8 @@ Checker-chan's use of information received from Google APIs adheres to the [Goog
 the Limited Use requirements.
 
 ---
+
+<a id="ja"></a>
 
 ## 日本語
 

@@ -2,9 +2,11 @@
 
 DRAFT — not published. / 下書き（未公開）
 
-[English](#english) · [日本語](#日本語)
+[English](#en) · [日本語](#ja)
 
 ---
+
+<a id="en"></a>
 
 ## English
 
@@ -40,6 +42,8 @@ Checker-chan is developed by one person in their free time, so there is no bug b
 **Good-faith research that follows these rules is welcome, and I will not take legal action against it.**
 
 ---
+
+<a id="ja"></a>
 
 ## 日本語
 

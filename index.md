@@ -2,9 +2,11 @@
 
 DRAFT — not published. / 下書き（未公開）
 
-[English](#english) · [日本語](#日本語)
+[English](#en) · [日本語](#ja)
 
 ---
+
+<a id="en"></a>
 
 ## English
 
@@ -68,6 +70,8 @@ nowhere. Read the [privacy policy](privacy.md).
 Contact: [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) · Security problems: see [SECURITY.md](SECURITY.md)
 
 ---
+
+<a id="ja"></a>
 
 ## 日本語
 
