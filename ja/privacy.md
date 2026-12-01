@@ -4,7 +4,7 @@
 
 **製品名：** Checker-chan（チェッカーちゃん）
 **開発者・データ管理者：** Tomoe Tezuka（ハンガリー在住・EU）
-**連絡先：** [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)
+**連絡先：** [checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com)
 **最終更新日：** 2026年11月30日
 
 ## 要約
@@ -70,7 +70,7 @@ Checker-chan 拡張機能に渡します。Checker-chan は差出人・宛先・
 
 ## あなたの権利（EU・GDPR）
 Checker-chan のデータ管理者は開発者です。Checker-chan は個人データを収集・保存しないため、通常、開示・訂正・削除できるあなたのデータを
-私たちは持っていません。それでも質問や請求はいつでも連絡先（[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)）へどうぞ。
+私たちは持っていません。それでも質問や請求はいつでも連絡先（[checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com)）へどうぞ。
 また、データ保護監督機関（ハンガリーでは国家データ保護・情報自由機関 NAIH、[naih.hu](https://naih.hu)、またはお住まいの EU 加盟国の監督機関）に苦情を申し立てる権利があります。
 
 ## 子ども

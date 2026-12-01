@@ -4,7 +4,7 @@
 
 **Product:** Checker-chan（チェッカーちゃん）
 **Developer and data controller:** Tomoe Tezuka, based in Hungary (EU)
-**Contact:** [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)
+**Contact:** [checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com)
 **Last updated:** 30 November 2026
 
 ## In short
@@ -74,7 +74,7 @@ technical access logs such as IP addresses; see the [GitHub General Privacy Stat
 ## Your rights (EU / GDPR)
 The developer is the data controller for Checker-chan. Because Checker-chan does not collect or store personal data, we
 normally hold no data about you that we could show, correct or delete. You can still contact us with any question or
-request ([mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)), and you have the right to complain to a data-protection authority — in
+request ([checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com)), and you have the right to complain to a data-protection authority — in
 Hungary this is the National Authority for Data Protection and Freedom of Information (NAIH, [naih.hu](https://naih.hu)), or the authority
 of the EU country where you live.
 

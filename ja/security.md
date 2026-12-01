@@ -5,11 +5,11 @@
 このページは **Checker-chan 自体のセキュリティ上の問題**についてです。たとえば、詐欺メールを Checker-chan に「✅ 公式確認済み」や
 「⚪ 通常」と表示させる方法、わざと判定を止めさせる方法、本来より多くの情報を読ませたり漏らさせたりする方法などです。
 
-Checker-chan が見逃した詐欺メールや、本物なのに偽物と判定されたメールの報告は、[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) に件名「Checker-chan feedback」で送ってください
+Checker-chan が見逃した詐欺メールや、本物なのに偽物と判定されたメールの報告は、[checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com) に件名「Checker-chan feedback」で送ってください
 （セキュリティ報告ではありません）。
 
 ## 報告のしかた
-**[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)** に、件名「Checker-chan security」でメールを送ってください。
+**[checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com)** に、件名「Checker-chan security」でメールを送ってください。
 修正されるまで、公開の issue や SNS などに書かないでください。
 
 含めてほしいこと：

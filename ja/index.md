@@ -75,4 +75,4 @@ Checker-chan は怪しい点ごとに点数を付け、結果と理由を表示�
 メールをどこにも送りません。詳しくは[プライバシーポリシー](privacy.md)をご覧ください。
 
 ## 連絡先
-連絡先：[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) ・ セキュリティ上の問題は [セキュリティポリシー](security.md) をご覧ください
+連絡先：[checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com) ・ セキュリティ上の問題は [セキュリティポリシー](security.md) をご覧ください

@@ -5,11 +5,11 @@
 This page is about security problems **in Checker-chan itself** — for example a way to make Checker-chan show "✅ Verified
 official" or "⚪ Normal" for a scam, to make it crash on purpose, or to make it read or reveal more than it should.
 
-To report a scam email that Checker-chan missed, or a genuine email it marked as fake, email [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) with the subject
+To report a scam email that Checker-chan missed, or a genuine email it marked as fake, email [checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com) with the subject
 "Checker-chan feedback" — that is not a security report.
 
 ## How to report
-Send an email to **[mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com)** with the subject "Checker-chan security".
+Send an email to **[checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com)** with the subject "Checker-chan security".
 Please do not open a public issue or post about it before it is fixed.
 
 Please include:
