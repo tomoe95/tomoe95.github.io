@@ -6,7 +6,7 @@ title: Checker-chan（チェッカーちゃん）
 <p class="draft-note">下書き（未公開）</p>
 <h1>Checker-chan</h1>
 <p class="reading">チェッカーちゃん</p>
-<p class="lead">このメール、本物？ セキュリティの専門家が見るポイントを読み取り、判定を<em>理由と一緒に</em>表示します。</p>
+<p class="lead">このメール、本物？ フィッシング詐欺によくある危険なサインをチェックし、判定を<em>理由と一緒に</em>表示します。</p>
 <div class="chips">
 <span class="chip danger">🔴 偽物の可能性が高い</span>
 <span class="chip caution">🟡 要注意</span>

@@ -6,7 +6,7 @@ title: Checker-chan
 <p class="draft-note">DRAFT — not published</p>
 <h1>Checker-chan</h1>
 <p class="reading">チェッカーちゃん</p>
-<p class="lead">Is this email real? Checker-chan reads the signs a security expert would look for — and shows you the verdict <em>with the reasons</em>.</p>
+<p class="lead">Is this email real? Checker-chan checks the common warning signs of phishing — and shows you the verdict <em>with the reasons</em>.</p>
 <div class="chips">
 <span class="chip danger">🔴 Likely fake</span>
 <span class="chip caution">🟡 Caution</span>
