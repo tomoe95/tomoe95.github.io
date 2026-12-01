@@ -23,6 +23,8 @@ title: Checker-chan
 <figcaption><strong>Gmail</strong> — genuine mail from well-known companies is marked as verified.</figcaption></figure>
 <figure><a href="../images/mac-danger-en.png"><img src="../images/mac-danger-en.png" alt="Mac Mail: likely fakes in red, suspicious mail in yellow; the banner and the Why panel show the reasons" loading="lazy"></a>
 <figcaption><strong>Mac Mail</strong> — scams turn red and suspicious mail yellow; the banner and the “Why” panel explain why.</figcaption></figure>
+<figure><a href="../images/mac-official-en.png"><img src="../images/mac-official-en.png" alt="Mac Mail: a genuine Google email with the green Verified official banner and panel" loading="lazy"></a>
+<figcaption><strong>Mac Mail</strong> — genuine mail gets a green “Verified official” banner.</figcaption></figure>
 <figure class="wide"><a href="../images/mac-real-scam.png"><img src="../images/mac-real-scam.png" alt="A real phishing email imitating Amazon.co.jp, caught by Checker-chan with score 65" loading="lazy"></a>
 <figcaption><strong>A real scam, caught</strong> — this email from the developer’s own inbox imitates Amazon.co.jp; it was not sent by Amazon. The name says “Amazon”, the address does not.</figcaption></figure>
 </div>
