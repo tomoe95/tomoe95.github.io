@@ -11,9 +11,10 @@ DRAFT — not published. / 下書き（未公開）
 **Checker-chan helps you spot fake emails: it marks likely scams in red and suspicious mail in yellow.**
 
 ![Gmail: the Checker-chan panel shows "🔴 Likely fake", score 130 and four reasons](images/gmail-danger-en.png)
-![Mac Mail: likely fakes in red, suspicious mail in yellow; the banner above the email and the "Why" panel show the reasons](images/mac-danger-en.png)
 
-![Mac Mail: a genuine Google email with the green "Verified official" banner and panel](images/mac-official-en.png)
+![Gmail: a genuine Google security email marked "✅ Verified official"](images/gmail-official-en.png)
+
+![Mac Mail: likely fakes in red, suspicious mail in yellow; the banner above the email and the "Why" panel show the reasons](images/mac-danger-en.png)
 
 ![A real phishing email that pretended to be Amazon.co.jp, caught by Checker-chan: the display name says Amazon, but the sender address is not Amazon's (score 65)](images/mac-real-scam.png)
 
@@ -73,11 +74,14 @@ Contact: [mikiwame.mailcheck@gmail.com](mailto:mikiwame.mailcheck@gmail.com) · 
 **Checker-chan は偽物のメールを見分ける手助けをします。詐欺の可能性が高いメールを赤、怪しいメールを黄色で示します。**
 
 ![Gmail：Checker-chan のパネルに「🔴 偽物の可能性が高い」、スコア 130 と4つの理由](images/gmail-danger-ja.png)
+
+![Gmail：本物の Google のセキュリティ通知に「✅ 公式確認済み」](images/gmail-official-ja.png)
+
 ![Mac のメール：偽物の可能性は赤、要注意は黄色。メールの上のバナーと「判定の理由」のパネルに理由が表示される](images/mac-danger-ja.png)
 
 ![Mac のメール：本物の Google のメールに緑の「公式確認済み」のバナーとパネル](images/mac-official-ja.png)
 
-![Amazon.co.jp になりすました本物のフィッシングメールを Checker-chan が検出：表示名は Amazon だが、送信元アドレスは Amazon のものではない（スコア 65）](images/mac-real-scam.png)
+![Amazon.co.jp になりすました本物のフィッシングメールを Checker-chan が検出：表示名は Amazon だが、送信元アドレスは Amazon のものではない（スコア 65）](images/mac-real-scam-ja.png)
 
 *開発者の受信トレイに実際に届いた詐欺メールです。Amazon.co.jp を装っていますが、Amazon が送ったものではありません。*
 
