@@ -2,7 +2,7 @@
 title: Checker-chan
 ---
 
-<div class="chooser">
+<div class="chooser" markdown="0">
 <h1>Checker-chan</h1>
 <p>Choose your language · 言語を選んでください</p>
 <div class="choices"><a href="en/" hreflang="en">English</a><a href="ja/" hreflang="ja">日本語</a></div>

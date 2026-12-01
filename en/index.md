@@ -2,7 +2,7 @@
 title: Checker-chan
 ---
 
-<section class="hero">
+<section class="hero" markdown="0">
 <h1>Checker-chan</h1>
 <p class="reading">チェッカーちゃん</p>
 <p class="lead">Is this email real? Checker-chan checks the common warning signs of phishing — and shows you the verdict <em>with the reasons</em>.</p>
@@ -15,7 +15,7 @@ title: Checker-chan
 <p class="platforms">For Gmail (web and phone) and Mail on the Mac · Japanese and English</p>
 </section>
 
-<div class="gallery">
+<div class="gallery" markdown="0">
 <figure><a href="../images/gmail-danger-en.png"><img src="../images/gmail-danger-en.png" alt="Gmail: the Checker-chan panel shows Likely fake, score 130, and four reasons" loading="lazy"></a>
 <figcaption><strong>Gmail</strong> — open an email and the panel tells you what is wrong with it.</figcaption></figure>
 <figure><a href="../images/gmail-official-en.png"><img src="../images/gmail-official-en.png" alt="Gmail: a genuine Google security email marked Verified official" loading="lazy"></a>

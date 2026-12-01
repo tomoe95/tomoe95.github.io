@@ -2,7 +2,7 @@
 title: Checker-chan（チェッカーちゃん）
 ---
 
-<section class="hero">
+<section class="hero" markdown="0">
 <h1>Checker-chan</h1>
 <p class="reading">チェッカーちゃん</p>
 <p class="lead">このメール、本物？ フィッシング詐欺によくある危険なサインをチェックし、判定を<em>理由と一緒に</em>表示します。</p>
@@ -15,7 +15,7 @@ title: Checker-chan（チェッカーちゃん）
 <p class="platforms">Gmail（Web・スマホ）と Mac のメール App に対応 ・ 日本語と英語</p>
 </section>
 
-<div class="gallery">
+<div class="gallery" markdown="0">
 <figure><a href="../images/gmail-danger-ja.png"><img src="../images/gmail-danger-ja.png" alt="Gmail：Checker-chan のパネルに偽物の可能性が高い、スコア 130 と4つの理由" loading="lazy"></a>
 <figcaption><strong>Gmail</strong> — メールを開くと、どこが怪しいのかをパネルで説明します。</figcaption></figure>
 <figure><a href="../images/gmail-official-ja.png"><img src="../images/gmail-official-ja.png" alt="Gmail：本物の Google のセキュリティ通知に公式確認済み" loading="lazy"></a>
