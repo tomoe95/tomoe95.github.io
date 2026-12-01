@@ -3,7 +3,6 @@ title: Checker-chan
 ---
 
 <section class="hero">
-<p class="draft-note">DRAFT — not published</p>
 <h1>Checker-chan</h1>
 <p class="reading">チェッカーちゃん</p>
 <p class="lead">Is this email real? Checker-chan checks the common warning signs of phishing — and shows you the verdict <em>with the reasons</em>.</p>
@@ -69,8 +68,10 @@ website or app instead of the link in the email.
 
 ## Install
 
-- Gmail add-on: TODO(owner): Google Workspace Marketplace link
-- Mac app: TODO(owner): download link / Mac App Store link — then Mail → Settings… → Extensions → tick Checker-chan
+Checker-chan is in a **test period** and not yet available to download.
+
+- **Gmail add-on:** coming to the Google Workspace Marketplace after testing. Want to try it now? Email [checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com).
+- **Mac app:** you can build it yourself for free with Xcode and your own Apple ID — see the [source code and instructions](https://github.com/tomoe95/phishing-mail-checker#build-it-yourself). Then: Mail → Settings… → Extensions → tick Checker-chan.
 
 ## Privacy
 Everything happens inside your Google account or on your Mac. Checker-chan has no server, stores nothing and sends your emails

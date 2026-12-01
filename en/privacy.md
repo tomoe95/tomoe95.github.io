@@ -1,11 +1,9 @@
 # Privacy Policy
 
-<p class="draft-note">DRAFT — not published</p>
-
 **Product:** Checker-chan（チェッカーちゃん）
 **Developer and data controller:** Tomoe Tezuka, based in Hungary (EU)
 **Contact:** [checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com)
-**Last updated:** 30 November 2026
+**Last updated:** 1 December 2026
 
 ## In short
 Checker-chan checks whether an email looks genuine or like a scam. **It does all of this inside your Google account
@@ -31,6 +29,10 @@ delete anything.
 
 - **Nothing is stored** — no copies, no history, no settings.
 - **Nothing is sent** to the developer or anyone else. Checker-chan has no server of its own and makes no internet requests.
+- **Test period only:** while Checker-chan is being tested, if the add-on crashes in an unexpected way, Google sends a short
+  technical error report (error message, time, possibly which account) to the developer's Google Cloud project, so the bug
+  can be fixed. It is designed not to contain your emails, and it is used only to fix bugs. This is switched off before
+  the public release.
 - **No tracking, no advertising, no analytics.**
 
 **Google's processing.** The add-on is built with Google Apps Script. Its code runs on Google's servers, as you, inside

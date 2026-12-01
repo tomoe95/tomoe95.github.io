@@ -1,7 +1,5 @@
 # Security Policy
 
-<p class="draft-note">DRAFT — not published</p>
-
 This page is about security problems **in Checker-chan itself** — for example a way to make Checker-chan show "✅ Verified
 official" or "⚪ Normal" for a scam, to make it crash on purpose, or to make it read or reveal more than it should.
 

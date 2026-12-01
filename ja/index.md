@@ -3,7 +3,6 @@ title: Checker-chan（チェッカーちゃん）
 ---
 
 <section class="hero">
-<p class="draft-note">下書き（未公開）</p>
 <h1>Checker-chan</h1>
 <p class="reading">チェッカーちゃん</p>
 <p class="lead">このメール、本物？ フィッシング詐欺によくある危険なサインをチェックし、判定を<em>理由と一緒に</em>表示します。</p>
@@ -67,8 +66,10 @@ Checker-chan は怪しい点ごとに点数を付け、結果と理由を表示�
 
 ## インストール
 
-- Gmail アドオン：TODO(owner): Google Workspace Marketplace のリンク
-- Mac アプリ：TODO(owner): ダウンロード／Mac App Store のリンク — その後 メール → 設定… → 機能拡張 → Checker-chan にチェック
+Checker-chan は現在**テスト期間中**で、まだダウンロードできません。
+
+- **Gmail アドオン：** テスト後に Google Workspace Marketplace で公開予定です。今すぐ試したい方は [checkerchan2027@gmail.com](mailto:checkerchan2027@gmail.com) までご連絡ください。
+- **Mac アプリ：** Xcode と自分の Apple ID があれば、無料で自分でビルドできます（[ソースコードと手順](https://github.com/tomoe95/phishing-mail-checker#build-it-yourself)）。その後 メール → 設定… → 機能拡張 → Checker-chan にチェック。
 
 ## プライバシー
 すべてあなたの Google アカウントの中か、あなたの Mac の中で行われます。Checker-chan にはサーバーがなく、何も保存せず、
