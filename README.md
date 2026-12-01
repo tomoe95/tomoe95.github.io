@@ -6,8 +6,9 @@ Website, privacy policy and security policy for **Checker-chan**, a tool that he
 Checker-chan（チェッカーちゃん）のウェブサイト、プライバシーポリシー、セキュリティポリシーです。
 偽物のメールを見分ける手助けをするツール（Gmail アドオンと Mac のメール拡張機能）です。
 
-**Status: draft — not released yet. / 状態：下書き（未公開・リリース前）**
+**Status: coming soon.** The live site (branch `main`) only shows a short "coming soon" page.
+The drafts are on the [`draft`](../../tree/draft) branch: the start page forwards visitors to `en/` or `ja/` by their
+browser's first language (nothing is stored); every page links to its twin in the other language.
 
-- [index.md](index.md) — what Checker-chan does / Checker-chan とは
-- [privacy.md](privacy.md) — privacy policy / プライバシーポリシー
-- [SECURITY.md](SECURITY.md) — reporting security problems / セキュリティ上の問題の報告
+**状態：準備中。** 公開中のサイト（`main` ブランチ）は「準備中」のページだけです。下書きは [`draft`](../../tree/draft) ブランチにあり、
+トップページがブラウザの第一言語に合わせて `en/` か `ja/` に案内します（何も保存しません）。各ページから他の言語に切り替えられます。
