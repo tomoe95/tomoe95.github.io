@@ -1,25 +1,37 @@
-# Checker-chan（チェッカーちゃん）
+---
+title: Checker-chan（チェッカーちゃん）
+---
 
-下書き（未公開）
+<section class="hero">
+<p class="draft-note">下書き（未公開）</p>
+<h1>Checker-chan</h1>
+<p class="reading">チェッカーちゃん</p>
+<p class="lead">このメール、本物？ セキュリティの専門家が見るポイントを読み取り、判定を<em>理由と一緒に</em>表示します。</p>
+<div class="chips">
+<span class="chip danger">🔴 偽物の可能性が高い</span>
+<span class="chip caution">🟡 要注意</span>
+<span class="chip normal">⚪ 通常</span>
+<span class="chip official">✅ 公式確認済み</span>
+</div>
+<p class="platforms">Gmail（Web・スマホ）と Mac のメール App に対応 ・ 日本語と英語</p>
+</section>
 
-[English](../en/)
-
-**Checker-chan は偽物のメールを見分ける手助けをします。詐欺の可能性が高いメールを赤、怪しいメールを黄色で示します。**
-
-![Gmail：Checker-chan のパネルに「🔴 偽物の可能性が高い」、スコア 130 と4つの理由](../images/gmail-danger-ja.png)
-
-![Gmail：本物の Google のセキュリティ通知に「✅ 公式確認済み」](../images/gmail-official-ja.png)
-
-![Mac のメール：偽物の可能性は赤、要注意は黄色。メールの上のバナーと「判定の理由」のパネルに理由が表示される](../images/mac-danger-ja.png)
-
-![Mac のメール：本物の Google のメールに緑の「公式確認済み」のバナーとパネル](../images/mac-official-ja.png)
-
-![Amazon.co.jp になりすました本物のフィッシングメールを Checker-chan が検出：表示名は Amazon だが、送信元アドレスは Amazon のものではない（スコア 65）](../images/mac-real-scam-ja.png)
-
-*開発者の受信トレイに実際に届いた詐欺メールです。Amazon.co.jp を装っていますが、Amazon が送ったものではありません。*
+<div class="gallery">
+<figure><a href="../images/gmail-danger-ja.png"><img src="../images/gmail-danger-ja.png" alt="Gmail：Checker-chan のパネルに偽物の可能性が高い、スコア 130 と4つの理由" loading="lazy"></a>
+<figcaption><strong>Gmail</strong> — メールを開くと、どこが怪しいのかをパネルで説明します。</figcaption></figure>
+<figure><a href="../images/gmail-official-ja.png"><img src="../images/gmail-official-ja.png" alt="Gmail：本物の Google のセキュリティ通知に公式確認済み" loading="lazy"></a>
+<figcaption><strong>Gmail</strong> — よく知られた会社からの本物のメールには「公式確認済み」と表示します。</figcaption></figure>
+<figure><a href="../images/mac-danger-ja.png"><img src="../images/mac-danger-ja.png" alt="Mac のメール：偽物の可能性は赤、要注意は黄色。バナーと判定の理由のパネル" loading="lazy"></a>
+<figcaption><strong>Mac のメール</strong> — 詐欺メールは赤、怪しいメールは黄色に。バナーと「判定の理由」で理由がわかります。</figcaption></figure>
+<figure><a href="../images/mac-official-ja.png"><img src="../images/mac-official-ja.png" alt="Mac のメール：本物の Google のメールに緑の公式確認済みのバナーとパネル" loading="lazy"></a>
+<figcaption><strong>Mac のメール</strong> — 本物のメールには緑の「公式確認済み」のバナー。</figcaption></figure>
+<figure class="wide"><a href="../images/mac-real-scam-ja.png"><img src="../images/mac-real-scam-ja.png" alt="Amazon.co.jp になりすました本物のフィッシングメールを Checker-chan がスコア 65 で検出" loading="lazy"></a>
+<figcaption><strong>本物の詐欺メールを検出</strong> — 開発者の受信トレイに実際に届いたメールです。Amazon.co.jp を装っていますが、Amazon が送ったものではありません。表示名は「Amazon」でも、アドレスは違います。</figcaption></figure>
+</div>
 
 ## どうやって判断するか
 Checker-chan は怪しい点ごとに点数を付け、結果と理由を表示します。
+
 - **送信元はメールサービスの認証を通ったか？** Gmail・iCloud・Outlook は、メールが名乗っているドメインから本当に送られたか
   （SPF・DKIM・DMARC）を記録しています。Checker-chan はあなたのメールサービス自身の結果を読み、詐欺師がメールの下の方に
   仕込む偽の結果は無視します。
@@ -47,12 +59,14 @@ Checker-chan は怪しい点ごとに点数を付け、結果と理由を表示�
 | スマホでは | Gmail アプリで表示 | iPhone のメールに旗が表示（背景色は表示されない） |
 
 ## 制限
+
 - **Gmail：** メールは**開いたときに**判定されます。受信トレイの一覧そのものには色は付きません。
 - **Mac：** **受信トレイ**に届く**新しい**メールだけを、Mac の電源が入ってメール App が動いている間に判定します。
   すでに届いていたメールは判定し直しません。
 - 認証結果の確認に対応しているのは Gmail・iCloud・Outlook / Microsoft 365 です。ほかのメールサービスでも、それ以外のチェックは働きます。
 
 ## インストール
+
 - Gmail アドオン：TODO(owner): Google Workspace Marketplace のリンク
 - Mac アプリ：TODO(owner): ダウンロード／Mac App Store のリンク — その後 メール → 設定… → 機能拡張 → Checker-chan にチェック
 

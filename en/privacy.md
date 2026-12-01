@@ -1,8 +1,6 @@
 # Privacy Policy
 
-DRAFT — not published.
-
-[日本語](../ja/privacy.md)
+<p class="draft-note">DRAFT — not published</p>
 
 **Product:** Checker-chan（チェッカーちゃん）
 **Developer and data controller:** Tomoe Tezuka, based in Hungary (EU)
@@ -30,6 +28,7 @@ delete anything.
 | Know your language / locale | to show the panel in your language |
 
 **What happens to it.** The check runs once, in memory, and the result is shown to you in the panel.
+
 - **Nothing is stored** — no copies, no history, no settings.
 - **Nothing is sent** to the developer or anyone else. Checker-chan has no server of its own and makes no internet requests.
 - **No tracking, no advertising, no analytics.**
@@ -46,6 +45,7 @@ to the Checker-chan extension. Checker-chan reads the sender, recipients, subjec
 sent to yourself, and it never looks into encrypted or digitally signed emails.
 
 **What happens to it.**
+
 - The check runs **entirely on your Mac**. The extension is not allowed to use the internet (macOS sandbox), so it cannot
   send anything anywhere.
 - Nothing is stored: no copies, no history. A short technical line (the result, e.g. "caution, score 35") is written to
@@ -64,6 +64,7 @@ This website uses no cookies, analytics or third-party scripts. The website host
 technical access logs such as IP addresses; see the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## How to stop using Checker-chan and remove its access
+
 - **Gmail:** open https://workspace.google.com/marketplace → ⚙️ "Manage apps" → Checker-chan → "Uninstall".
   (Test installs: Apps Script editor → Deploy → Test deployments → Uninstall.)
   Then remove its access at https://myaccount.google.com/permissions → Checker-chan → "Delete all connections".

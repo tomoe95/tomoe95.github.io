@@ -1,23 +1,35 @@
-# Checker-chan（チェッカーちゃん）
+---
+title: Checker-chan
+---
 
-DRAFT — not published.
+<section class="hero">
+<p class="draft-note">DRAFT — not published</p>
+<h1>Checker-chan</h1>
+<p class="reading">チェッカーちゃん</p>
+<p class="lead">Is this email real? Checker-chan reads the signs a security expert would look for — and shows you the verdict <em>with the reasons</em>.</p>
+<div class="chips">
+<span class="chip danger">🔴 Likely fake</span>
+<span class="chip caution">🟡 Caution</span>
+<span class="chip normal">⚪ Normal</span>
+<span class="chip official">✅ Verified official</span>
+</div>
+<p class="platforms">For Gmail (web and phone) and Mail on the Mac · Japanese and English</p>
+</section>
 
-[日本語](../ja/)
-
-**Checker-chan helps you spot fake emails: it marks likely scams in red and suspicious mail in yellow.**
-
-![Gmail: the Checker-chan panel shows "🔴 Likely fake", score 130 and four reasons](../images/gmail-danger-en.png)
-
-![Gmail: a genuine Google security email marked "✅ Verified official"](../images/gmail-official-en.png)
-
-![Mac Mail: likely fakes in red, suspicious mail in yellow; the banner above the email and the "Why" panel show the reasons](../images/mac-danger-en.png)
-
-![A real phishing email that pretended to be Amazon.co.jp, caught by Checker-chan: the display name says Amazon, but the sender address is not Amazon's (score 65)](../images/mac-real-scam.png)
-
-*A real scam email from the developer's own inbox — it imitates Amazon.co.jp; it was not sent by Amazon.*
+<div class="gallery">
+<figure><a href="../images/gmail-danger-en.png"><img src="../images/gmail-danger-en.png" alt="Gmail: the Checker-chan panel shows Likely fake, score 130, and four reasons" loading="lazy"></a>
+<figcaption><strong>Gmail</strong> — open an email and the panel tells you what is wrong with it.</figcaption></figure>
+<figure><a href="../images/gmail-official-en.png"><img src="../images/gmail-official-en.png" alt="Gmail: a genuine Google security email marked Verified official" loading="lazy"></a>
+<figcaption><strong>Gmail</strong> — genuine mail from well-known companies is marked as verified.</figcaption></figure>
+<figure><a href="../images/mac-danger-en.png"><img src="../images/mac-danger-en.png" alt="Mac Mail: likely fakes in red, suspicious mail in yellow; the banner and the Why panel show the reasons" loading="lazy"></a>
+<figcaption><strong>Mac Mail</strong> — scams turn red and suspicious mail yellow; the banner and the “Why” panel explain why.</figcaption></figure>
+<figure><a href="../images/mac-real-scam.png"><img src="../images/mac-real-scam.png" alt="A real phishing email imitating Amazon.co.jp, caught by Checker-chan with score 65" loading="lazy"></a>
+<figcaption><strong>A real scam, caught</strong> — this email from the developer’s own inbox imitates Amazon.co.jp; it was not sent by Amazon. The name says “Amazon”, the address does not.</figcaption></figure>
+</div>
 
 ## How it decides
 Checker-chan gives each email points for warning signs and shows the result with the reasons:
+
 - **Did the sender pass the email provider's checks?** Gmail, iCloud and Outlook record whether a message really came from
   the domain it claims (SPF, DKIM, DMARC). Checker-chan reads your own provider's result — and ignores fake results that
   scammers hide further down in the message.
@@ -46,6 +58,7 @@ website or app instead of the link in the email.
 | On your phone | Yes, in the Gmail app | The flag appears in Mail on iPhone (the background colour does not) |
 
 ## Limits
+
 - **Gmail:** an email is checked **when you open it**. The inbox list itself is not coloured.
 - **Mac:** only **new** emails arriving in the **Inbox** are checked, and only while your Mac is on with Mail running.
   Emails that were already there are not re-checked.
@@ -53,6 +66,7 @@ website or app instead of the link in the email.
   checks still work.
 
 ## Install
+
 - Gmail add-on: TODO(owner): Google Workspace Marketplace link
 - Mac app: TODO(owner): download link / Mac App Store link — then Mail → Settings… → Extensions → tick Checker-chan
 
