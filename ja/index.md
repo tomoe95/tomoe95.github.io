@@ -51,6 +51,7 @@ Checker-chan は怪しい点ごとに点数を付け、結果と理由を表示�
 公式サイトやアプリから確認してください。
 
 ## 使える場所
+
 | | Gmail アドオン | Mac のメール拡張機能 |
 |---|---|---|
 | どこで | Web 版 Gmail と、iPhone / Android の Gmail アプリ | Mac のメール App（iCloud・Gmail・Outlook のアカウント） |

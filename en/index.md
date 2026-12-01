@@ -52,6 +52,7 @@ A real account can be hacked, and new tricks appear all the time. If something f
 website or app instead of the link in the email.
 
 ## Where it works
+
 | | Gmail add-on | Mac Mail extension |
 |---|---|---|
 | Where | Gmail on the web, and the Gmail app on iPhone / Android | The Mail app on a Mac (iCloud, Gmail and Outlook accounts) |

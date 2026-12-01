@@ -18,6 +18,7 @@ Gmail language (to show Japanese or English). It cannot read any other email, an
 delete anything.
 
 **Permissions it asks Google for:**
+
 | Permission | Why |
 |---|---|
 | Run as a Gmail add-on | to show the Checker-chan panel in Gmail |
